@@ -11,3 +11,7 @@
 - Hidden env overrides for packaging smoke tests: `GOBLIN_GRID_SETTINGS` (settings file path) and `GOBLIN_GRID_ALLOW_SECOND=1` (skip the single-instance mutex).
 - Installer hand-off: `goblin_grid/installopts.py` applies `%APPDATA%\Goblin Grid\install-options.json` (startWithWindows) once per `writtenAt` stamp; new setting `applied_install_at`.
 - Two new unit tests (44 total).
+## 0.1.1
+- Small "Tip the goblins a coffee" link in the window footer (opens Buy Me a Coffee in your browser only when clicked).
+- Fixed a rare start-up crash when audio devices were scanned from two threads at once.
+- Dark buttons now have readable text.

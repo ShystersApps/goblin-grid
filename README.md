@@ -100,7 +100,8 @@ The tests need no APC and no sound. See `docs/ARCHITECTURE.md`. Not hardware-tes
 Made by ShysApps (Bry Shy). MIT licensed.
 
 - Discord: https://discord.gg/5e5CUZZHk
-- Buy Me a Coffee: https://buymeacoffee.com/shysapps
 - GitHub: https://github.com/ShystersApps
 
-Privacy: Goblin Grid has no network code. Audio is analysed in memory and never stored or sent anywhere.
+Goblin Grid is free. If it makes your desk happier, you can [tip the goblins a coffee](https://buymeacoffee.com/shysapps). Totally optional.
+
+Privacy: Goblin Grid has no network code (the coffee link in the window only opens your browser when you click it). Audio is analysed in memory and never stored or sent anywhere.

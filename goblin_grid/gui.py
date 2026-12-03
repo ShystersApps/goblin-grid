@@ -4,6 +4,7 @@ from __future__ import annotations
 import os
 import threading
 import tkinter as tk
+import webbrowser
 from tkinter import ttk
 
 from . import autostart
@@ -239,6 +240,17 @@ class GoblinGUI:
         body = self._card(left, "Wake with the PC", "Optional: start Goblin Grid when you sign in to Windows")
         self.var_boot = tk.BooleanVar(value=self.s.start_with_windows)
         self._check(body, "Start with Windows (starts minimized)", self.var_boot, self._changed).pack(fill="x")
+        # Quiet footer: credit plus an optional tip link. No pop-ups, no nagging.
+        foot = tk.Frame(left, bg=BG)
+        foot.pack(fill="x", pady=(6, 0))
+        tk.Label(foot, text="Free and open source, made by ShysApps.", bg=BG, fg=MUTED,
+                 font=(FONT, 8)).pack(side="left")
+        tip = tk.Label(foot, text="Tip the goblins a coffee", bg=BG, fg=MUTED, font=(FONT, 8, "underline"),
+                       cursor="hand2")
+        tip.pack(side="left", padx=(6, 0))
+        tip.bind("<Button-1>", lambda e: webbrowser.open("https://buymeacoffee.com/shysapps"))
+        tip.bind("<Enter>", lambda e: tip.config(fg=GOLD))
+        tip.bind("<Leave>", lambda e: tip.config(fg=MUTED))
 
     def _slider(self, parent, label, var, lo, hi):
         row = tk.Frame(parent, bg=PANEL)

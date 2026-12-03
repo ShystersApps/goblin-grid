@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "goblin-grid"
+version = "0.1.0"
+description = "A goblin-run light show for the Akai APC mini mk2"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "ShysApps (Bry Shy)" }]
+dependencies = ["numpy>=1.26", "PyAudioWPatch>=0.2.12", "pycaw>=20240210"]
+
+[project.scripts]
+goblin-grid = "goblin_grid.app:main"
+
+[tool.setuptools]
+packages = ["goblin_grid"]
+
+[tool.setuptools.package-data]
+goblin_grid = ["assets/*"]

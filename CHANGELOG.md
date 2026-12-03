@@ -13,5 +13,3 @@
 - Two new unit tests (44 total).
 ## 0.1.1
 - Small "Tip the goblins a coffee" link in the window footer (opens Buy Me a Coffee in your browser only when clicked).
-- Fixed a rare start-up crash when audio devices were scanned from two threads at once.
-- Dark buttons now have readable text.

@@ -2,6 +2,12 @@
 
 *A goblin-run light show for the Akai APC mini mk2.*
 
+![The Goblin Grid window, with the live preview of the pads](docs/screenshot.png)
+
+<img src="docs/lightshow.gif" width="300" alt="Goblin Grid visualizers on the 8x8 pads">
+
+*The window, and a few of the visualizers as rendered for the pads (demo audio).*
+
 Goblin Grid turns the 8x8 pads of an **Akai APC mini mk2** into a sound-reactive light show, a clock, a PC monitor and a per-app volume mixer. The goblins listen to whatever your PC is playing (or your microphone), do the maths, and paint the pads in true 24-bit colour at 30 frames per second. A small goblin-themed window shows a live preview of the pads, so you can play with it even when the APC is not plugged in.
 
 Not affiliated with Akai. Windows 10/11 only.
